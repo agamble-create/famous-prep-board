@@ -1,5 +1,5 @@
 {
- "date": "Sunday, November 29, 2026",
+ "date": "Monday, November 30, 2026",
  "make": [
   [
    "Rugelach — Apricot",
@@ -22,20 +22,8 @@
    "MAKE 1 BATCH"
   ],
   [
-   "Hamantaschen — Poppy",
-   "MAKE 1 BATCH"
-  ],
-  [
    "Linzer Tart — Raspberry",
    "MAKE 2 BATCHES"
-  ],
-  [
-   "Rainbow Sprinkle — Jumbo",
-   "MAKE 1 BATCH"
-  ],
-  [
-   "Chocolate Babka",
-   "MAKE 1 BATCH"
   ]
  ],
  "bake": [
@@ -93,20 +81,8 @@
      "MAKE 1 BATCH"
     ],
     [
-     "Hamantaschen — Poppy",
-     "MAKE 1 BATCH"
-    ],
-    [
      "Linzer Tart — Raspberry",
      "MAKE 2 BATCHES"
-    ],
-    [
-     "Rainbow Sprinkle — Jumbo",
-     "MAKE 1 BATCH"
-    ],
-    [
-     "Chocolate Babka",
-     "MAKE 1 BATCH"
     ]
    ]
   },
@@ -144,23 +120,19 @@
    "rows": [
     [
      "Chocolate Cake",
-     "MAKE 3 CAKES"
+     "MAKE 2 CAKES"
     ],
     [
      "Funfetti Cake",
-     "MAKE 2 CAKES"
-    ],
-    [
-     "Oreo Cake",
-     "MAKE 2 CAKES"
+     "MAKE 1 CAKE"
     ],
     [
      "Strawberry Shortcake",
-     "MAKE 9 PANS"
+     "MAKE 12 PANS"
     ],
     [
      "Black & White",
-     "MAKE 8 BATCHES"
+     "MAKE 4 BATCHES"
     ],
     [
      "Carrot Cake",
@@ -179,7 +151,7 @@
     ],
     [
      "Potato Knish",
-     "MAKE 14"
+     "MAKE 10"
     ],
     [
      "Meat Knish",
@@ -196,5 +168,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T10:57:39+00:00"
+ "updated": "2026-11-30T10:57:44+00:00"
 }
